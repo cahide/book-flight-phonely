@@ -1,0 +1,100 @@
+country,city_name,airport_name,iata_code
+United States,Atlanta,Hartsfield-Jackson Atlanta International Airport,ATL
+United States,Los Angeles,Los Angeles International Airport,LAX
+United States,Chicago,O Hare International Airport,ORD
+United States,Dallas,Dallas Fort Worth International Airport,DFW
+United States,Denver,Denver International Airport,DEN
+United States,New York,John F Kennedy International Airport,JFK
+United States,San Francisco,San Francisco International Airport,SFO
+United States,Seattle,Seattle Tacoma International Airport,SEA
+United States,Las Vegas,Harry Reid International Airport,LAS
+United States,Orlando,Orlando International Airport,MCO
+United States,Miami,Miami International Airport,MIA
+United States,Boston,Logan International Airport,BOS
+United States,Phoenix,Phoenix Sky Harbor International Airport,PHX
+United States,Houston,George Bush Intercontinental Airport,IAH
+United States,Charlotte,Charlotte Douglas International Airport,CLT
+United States,Newark,Newark Liberty International Airport,EWR
+United States,Minneapolis,Minneapolis Saint Paul International Airport,MSP
+United States,Detroit,Detroit Metropolitan Airport,DTW
+United States,Philadelphia,Philadelphia International Airport,PHL
+United States,Salt Lake City,Salt Lake City International Airport,SLC
+United States,San Diego,San Diego International Airport,SAN
+United States,Washington DC,Ronald Reagan Washington National Airport,DCA
+United States,Baltimore,Baltimore Washington International Airport,BWI
+United States,Tampa,Tampa International Airport,TPA
+United States,Portland,Portland International Airport,PDX
+Canada,Toronto,Toronto Pearson International Airport,YYZ
+Canada,Vancouver,Vancouver International Airport,YVR
+Canada,Montreal,Montreal Trudeau International Airport,YUL
+Canada,Calgary,Calgary International Airport,YYC
+Canada,Ottawa,Ottawa Macdonald Cartier International Airport,YOW
+Canada,Edmonton,Edmonton International Airport,YEG
+Canada,Winnipeg,Winnipeg James Armstrong Richardson International Airport,YWG
+Mexico,Mexico City,Mexico City International Airport,MEX
+Mexico,Cancun,Cancun International Airport,CUN
+Mexico,Guadalajara,Guadalajara International Airport,GDL
+United Kingdom,London,Heathrow Airport,LHR
+United Kingdom,London,Gatwick Airport,LGW
+United Kingdom,Manchester,Manchester Airport,MAN
+Ireland,Dublin,Dublin Airport,DUB
+France,Paris,Charles de Gaulle Airport,CDG
+France,Paris,Orly Airport,ORY
+Netherlands,Amsterdam,Amsterdam Schiphol Airport,AMS
+Germany,Frankfurt,Frankfurt Airport,FRA
+Germany,Munich,Munich Airport,MUC
+Spain,Madrid,Adolfo Suarez Madrid Barajas Airport,MAD
+Spain,Barcelona,Barcelona El Prat Airport,BCN
+Italy,Rome,Leonardo da Vinci Fiumicino Airport,FCO
+Italy,Milan,Milan Malpensa Airport,MXP
+Switzerland,Zurich,Zurich Airport,ZRH
+Austria,Vienna,Vienna International Airport,VIE
+Belgium,Brussels,Brussels Airport,BRU
+Portugal,Lisbon,Humberto Delgado Airport,LIS
+Denmark,Copenhagen,Copenhagen Airport,CPH
+Denmark,Aalborg,Aalborg Airport,AAL
+Norway,Oslo,Oslo Airport,OSL
+Sweden,Stockholm,Stockholm Arlanda Airport,ARN
+Finland,Helsinki,Helsinki Airport,HEL
+Iceland,Reykjavik,Keflavik International Airport,KEF
+Greece,Athens,Athens International Airport,ATH
+Turkey,Istanbul,Istanbul Airport,IST
+Turkey,Istanbul,Sabiha Gokcen International Airport,SAW
+United Arab Emirates,Dubai,Dubai International Airport,DXB
+Qatar,Doha,Hamad International Airport,DOH
+Saudi Arabia,Riyadh,King Khalid International Airport,RUH
+Israel,Tel Aviv,Ben Gurion Airport,TLV
+Egypt,Cairo,Cairo International Airport,CAI
+South Africa,Johannesburg,O R Tambo International Airport,JNB
+Morocco,Casablanca,Mohammed V International Airport,CMN
+India,Delhi,Indira Gandhi International Airport,DEL
+India,Mumbai,Chhatrapati Shivaji Maharaj International Airport,BOM
+India,Bengaluru,Kempegowda International Airport,BLR
+Singapore,Singapore,Singapore Changi Airport,SIN
+Thailand,Bangkok,Suvarnabhumi Airport,BKK
+Malaysia,Kuala Lumpur,Kuala Lumpur International Airport,KUL
+Indonesia,Jakarta,Soekarno Hatta International Airport,CGK
+Philippines,Manila,Ninoy Aquino International Airport,MNL
+Vietnam,Ho Chi Minh City,Tan Son Nhat International Airport,SGN
+China,Beijing,Beijing Capital International Airport,PEK
+China,Shanghai,Shanghai Pudong International Airport,PVG
+Hong Kong,Hong Kong,Hong Kong International Airport,HKG
+Taiwan,Taipei,Taiwan Taoyuan International Airport,TPE
+Japan,Tokyo,Haneda Airport,HND
+Japan,Tokyo,Narita International Airport,NRT
+Japan,Osaka,Kansai International Airport,KIX
+South Korea,Seoul,Incheon International Airport,ICN
+Australia,Sydney,Sydney Kingsford Smith Airport,SYD
+Australia,Melbourne,Melbourne Airport,MEL
+Australia,Brisbane,Brisbane Airport,BNE
+New Zealand,Auckland,Auckland Airport,AKL
+Brazil,Sao Paulo,Sao Paulo Guarulhos International Airport,GRU
+Brazil,Rio de Janeiro,Rio de Janeiro Galeao International Airport,GIG
+Argentina,Buenos Aires,Ezeiza International Airport,EZE
+Chile,Santiago,Arturo Merino Benitez International Airport,SCL
+Peru,Lima,Jorge Chavez International Airport,LIM
+Colombia,Bogota,El Dorado International Airport,BOG
+Panama,Panama City,Tocumen International Airport,PTY
+Costa Rica,San Jose,Juan Santamaria International Airport,SJO
+Puerto Rico,San Juan,Luis Munoz Marin International Airport,SJU
+Jamaica,Montego Bay,Sangster International Airport,MBJ
