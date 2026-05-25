@@ -16,7 +16,7 @@ Run locally:
 Endpoints:
 POST /resolve-airport { "input": "Los Angeles" }
 POST /search-flights { "from": "LAX", "to": "JFK", "date": "2026-06-15" }
-POST /create-booking { "flight_id": "NV102", "passenger_name": "Jade Tuncer", "contact": "jade@example.com" }
+POST /create-booking { "flight_id": "NV102", "passenger_name": "Cahide Tuncer", "contact": "cahide@example.com" }
 POST /send-confirmation { "confirmation_number": "NV123ABC" }
 
 Special no-flight test:
